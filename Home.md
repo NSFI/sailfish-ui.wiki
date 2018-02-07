@@ -1,1 +1,1 @@
-Welcome to the sailfish-ui wiki! test
+Welcome to the sailfish-ui wiki! 
